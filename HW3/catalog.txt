@@ -1,0 +1,3 @@
+Clean Code:Robert Martin:9876543210987:3
+Effective Java:Joshua Bloch:9780134685991:4
+Java Programming:Deitel:1234567890123:5

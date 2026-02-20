@@ -1,0 +1,1 @@
+[2026-02-20T20:53:17.131469300] INVALID LINE: "Broken Book:Author:123:5" - InvalidISBNException: ISBN must be exactly 13 numeric digits.
